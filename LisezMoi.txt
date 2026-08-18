@@ -1,0 +1,13 @@
+Création du projet Processing
+2026 08 17
+
+Sert à créer des projets JAVA de base.
+
+Le premier project,
+Date 2026 08 17
+Arduino_Project 14
+Sert à communiquer avec le project du même nom dans le répertoire/projet Arduino.
+Fonctionne bien avec un fichier local.
+Lors fichier démo dans le projet Arduino n'est pas ou n'est pu un fichier png valide.
+
+
